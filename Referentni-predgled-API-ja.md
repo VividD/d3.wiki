@@ -7,33 +7,33 @@ D3 koristi [semanticke verzije](http://semver.org). Mozete videti tekucu verziju
 Pogledajte jedan od sledecih linkova:
 
 * [Core](#d3-core) - selections, transitions, data, localization, colors, etc.
-* [Scales](#d3scale-scales) - convert between data and visual encodings
+* [Skale](#d3scale-scales) - convert between data and visual encodings
 * [SVG](#d3svg-svg) - utilities for creating Scalable Vector Graphics
-* [Time](#d3time-time) - parse or format times, compute calendar intervals, etc.
+* [Vreme](#d3time-time) - parse or format times, compute calendar intervals, etc.
 * [Layouts](#d3layout-layouts) - derive secondary data for positioning elements
-* [Geography](#d3geo-geography) - project spherical coordinates, latitude & longitude math
-* [Geometry](#d3geom-geometry) - utilities for 2D geometry, such as Voronoi diagrams and quadtrees
+* [Geografija](#d3geo-geography) - project spherical coordinates, latitude & longitude math
+* [Geometrija](#d3geom-geometry) - utilities for 2D geometry, kao sto su Voronoj diagrami i quadtrees
 * [Ponasanja](#d3behavior-behaviors) - reusable interaction behaviors
 
-## [d3 (core)](Core)
+## [d3 (jezgro)](Core)
 
-### [Selections](Selections)
+### [Selekcije](Selections)
 
-* [d3.select](Selections#d3_select) - select an element from the current document.
-* [d3.selectAll](Selections#d3_selectAll) - select multiple elements from the current document.
-* [selection.attr](Selections#attr) - get or set attribute values.
-* [selection.classed](Selections#classed) - add or remove CSS classes.
-* [selection.style](Selections#style) - get or set style properties.
-* [selection.property](Selections#property) - get or set raw properties.
-* [selection.text](Selections#text) - get or set text content.
-* [selection.html](Selections#html) - get or set inner HTML content.
+* [d3.select](Selections#d3_select) - selektuje element tekuceg dokumenta.
+* [d3.selectAll](Selections#d3_selectAll) - selektuje vise elemenata tekuceg dokumenta.
+* [selection.attr](Selections#attr) - vraca ili postavlja vrednost atributa.
+* [selection.classed](Selections#classed) - dodaje ili odstranjuje CSS klase.
+* [selection.style](Selections#style) - vraca ili postavlja svojstva stila.
+* [selection.property](Selections#property) - vraca ili postavlja  raw properties.
+* [selection.text](Selections#text) - vraca ili postavlja  text content.
+* [selection.html](Selections#html) - vraca ili postavlja  inner HTML content.
 * [selection.append](Selections#append) - create and append new elements.
 * [selection.insert](Selections#insert) - create and insert new elements before existing elements.
 * [selection.remove](Selections#remove) - remove elements from the document.
-* [selection.data](Selections#data) - get or set data for a group of elements, while computing a relational join.
+* [selection.data](Selections#data) - vraca ili postavlja  data for a group of elements, while computing a relational join.
 * [selection.enter](Selections#enter) - returns placeholders for missing elements.
 * [selection.exit](Selections#exit) - returns elements that are no longer needed.
-* [selection.datum](Selections#datum) - get or set data for individual elements, without computing a join.
+* [selection.datum](Selections#datum) - vraca ili postavlja  data for individual elements, without computing a join.
 * [selection.filter](Selections#filter) - filter a selection based on data.
 * [selection.sort](Selections#sort) - sort elements in the document based on data.
 * [selection.order](Selections#order) - reorders elements in the document to match the selection.
