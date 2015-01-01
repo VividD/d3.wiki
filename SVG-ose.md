@@ -1,6 +1,6 @@
 > [Wiki](Home) ▸ [[API Reference]] ▸ [[SVG]] ▸ **SVG Axes**
 
-D3’s [axis component](http://bl.ocks.org/mbostock/1166403) displays reference lines for scales automatically. This lets you focus on displaying the data, while the axis component takes care of the tedious task of drawing axes and labeled ticks.
+D3’s [komponenta osa](http://bl.ocks.org/mbostock/1166403) automatski prikazuje referentne linije za skale. To vam omogucava da se fokusirate na prikaz podataka, dok za to vreme komponenta osa zavrsava tezak posao crtanja osa i oznacenih crtica na njima.
 
 [![Axis Component](http://bl.ocks.org/mbostock/raw/1166403/thumbnail.png)](http://bl.ocks.org/mbostock/1166403)
 [![6186172](http://bl.ocks.org/mbostock/raw/6186172/thumbnail.png)](http://bl.ocks.org/mbostock/6186172)
@@ -18,7 +18,7 @@ D3’s [axis component](http://bl.ocks.org/mbostock/1166403) displays reference 
 [![1849162](http://bl.ocks.org/mbostock/raw/1849162/thumbnail.png)](http://bl.ocks.org/mbostock/1849162)
 [![4323929](http://bl.ocks.org/mbostock/raw/4323929/thumbnail.png)](http://bl.ocks.org/mbostock/4323929)
 
-## Axis
+## Ose
 
 The axis component is designed to work with D3’s [quantitative](Quantitative-Scales), [time](Time-Scales) and [ordinal](Ordinal-Scales) scales.
 
