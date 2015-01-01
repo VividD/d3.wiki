@@ -768,11 +768,11 @@ Pogledajte jedan od sledecih linkova:
 * [drag.origin](Drag-Behavior#origin)
 * [drag.on](Drag-Behavior#on)
 
-### [Zoom](Zoom-Behavior)
+### [Zumiranje](Zoom-Behavior)
 
-* [d3.behavior.zoom](Zoom-Behavior#zoom) - create a zoom behavior.
-* [zoom](Zoom-Behavior#_zoom) - apply the zoom behavior to the selected elements.
-* [zoom.scale](Zoom-Behavior#scale) - the current scale factor.
+* [d3.behavior.zoom](Zoom-Behavior#zoom) - stvara ponasanje zumiranja.
+* [zoom](Zoom-Behavior#_zoom) - primenjuje ponasanje zumiranjana izavbrani element.
+* [zoom.scale](Zoom-Behavior#scale) - tekuci faktor skaliranja.
 * [zoom.translate](Zoom-Behavior#translate) - the current translate offset.
 * [zoom.scaleExtent](Zoom-Behavior#scaleExtent) - optional limits on the scale factor.
 * [zoom.center](Zoom-Behavior#center) - an optional focal point for mousewheel zooming.
