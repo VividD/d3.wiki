@@ -24,11 +24,11 @@ The axis component is designed to work with D3’s [quantitative](Quantitative-S
 
 <a name="axis" href="SVG-Axes#axis">#</a> d3.svg.<b>axis</b>()
 
-Create a new default axis.
+Stvara novu podrazumevanu osu.
 
 <a name="_axis" href="SVG-Axes#_axis">#</a> <b>axis</b>(<i>selection</i>)
 
-Apply the axis to a [selection](Selections) or [transition](Transitions). The selection must contain an `svg` or `g` element. For example:
+Primenjuje osu na [selekciju](Selections) ili [tranziciju](Transitions). Selekcija mora sadrzati barem jedan `svg` ili `g` element. Na primer:
 
 ```js
 d3.select("body").append("svg")
@@ -40,9 +40,9 @@ d3.select("body").append("svg")
     .call(axis);
 ```
 
-<a name="scale" href="#scale">#</a> axis.<b>scale</b>([<i>scale</i>])
+<a name="scale" href="#scale">#</a> axis.<b>scale</b>([<i>skala</i>])
 
-If *scale* is specified, sets the scale and returns the axis. If *scale* is not specified, returns the current scale which defaults to a linear scale.
+Ako je *skala* is specificirana, postavlja skalu i vraca osu. Ako *scale* nije specificirana, vraca tekucu skalu cija je podrazumevana vrendost linearna skala.
 
 <a name="orient" href="#orient">#</a> axis.<b>orient</b>([<i>orientation</i>])
 
