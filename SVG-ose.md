@@ -20,7 +20,7 @@ D3’s [komponenta osa](http://bl.ocks.org/mbostock/1166403) automatski prikazuj
 
 ## Ose
 
-The axis component is designed to work with D3’s [quantitative](Quantitative-Scales), [time](Time-Scales) and [ordinal](Ordinal-Scales) scales.
+Komponenta osa je predvidjena da radi sa D3 [kvantitivnim](Quantitative-Scales), [vremenskim](Time-Scales) i [ordinalnim](Ordinal-Scales) skalama.
 
 <a name="axis" href="SVG-Axes#axis">#</a> d3.svg.<b>axis</b>()
 
@@ -44,16 +44,16 @@ d3.select("body").append("svg")
 
 Ako je *skala* is specificirana, postavlja skalu i vraca osu. Ako *scale* nije specificirana, vraca tekucu skalu cija je podrazumevana vrendost linearna skala.
 
-<a name="orient" href="#orient">#</a> axis.<b>orient</b>([<i>orientation</i>])
+<a name="orient" href="#orient">#</a> axis.<b>orient</b>([<i>orijentacija</i>])
 
-If *orientation* is specified, sets the orientation and returns the axis. If *orientation* is not specified, returns the current orientation which defaults to `"bottom"`. The following orientations are supported:
+If *orijentacija* is specified, sets the orientation and returns the axis. If *orijentacija* is not specified, returns the current orientation which defaults to `"bottom"`. Sledece orijentacije su podrzane:
 
-* `"top"` - horizontal axis with ticks above the domain path
-* `"bottom"` - horizontal axis with ticks below the domain path
-* `"left"` - vertical axis with ticks to the left of the domain path
-* `"right"` - vertical axis with ticks to the right of the domain path
+* `"top"` - horizontalna osa sa crticama iznad linije domena
+* `"bottom"` - horizontalna osa sa crticama ispod linije domena
+* `"left"` - vertikalna osa sa crticama sa leve strane linije domena
+* `"right"` - vertikalna osa sa crticama sa desne strane linije domena
 
-If the specified *orientation* is not one of the supported values, the axis reverts to the default orientation. Changing the orientation affects the position of the ticks and their labels in relation to the axis path, but does not change the position of the axis itself; to change the position of the axis with respect to the plot, specify a [[transform|http://www.w3.org/TR/SVG/coords.html#TransformAttribute]] attribute on the containing `g` element.
+Ako specificirana *orijentacija* nije nijedna od podrzanih vrednosti, osa se vraca na podrazumevanu orijentaciju. Changing the orijentacija affects the position of the ticks and their labels in relation to the axis path, but does not change the position of the axis itself; da biste promenili polozaj ose u odnosu na crtez, specificirajte atribut [[transform|http://www.w3.org/TR/SVG/coords.html#TransformAttribute]] nadredjenog `g` elementa.
 
 <a name="ticks" href="#ticks">#</a> axis.<b>ticks</b>([<i>arguments…</i>])
 
